@@ -3,7 +3,8 @@
 # pretending he never touched the cushion and nothing happened.
 # Chosen from 320 screened concepts after 50 check rounds.
 # Gate: /output/entry.png, PNG or JPEG, at most 1 MiB, 1024x1024.
-# entry.jpg measured 1024x1024 JPEG, 282571 bytes, no text at all.
+# entry.jpg measured 1024x1024 JPEG, 362071 bytes, no text at all.
+# Photorealistic replacement: real-photo golden, green torn sofa.
 # Final title: Wasn't Me, Says the Fluff Wig.
 import os
 import shutil
@@ -14,7 +15,7 @@ import shutil
 # - the sideways glance and raised brows sell innocent pretence;
 # - a wig-like clump of fluff on his head betrays him in the same beat;
 # - one small fluff ball stuck on his nose is the second betrayal gag;
-# - the teal sofa's cushion is exploded, its empty cover draped limp;
+# - the green sofa's cushion is torn open, fluff spilling everywhere;
 # - white fluff drifts around his paws, in the air, and across the rug;
 # - golden fur against teal and white stays readable at thumbnail size;
 # - there is deliberately no text, sign, label, speech bubble or caption.
