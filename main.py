@@ -1,24 +1,29 @@
-# Sofa Fluff Denial: Pairwise Image Judge.
-# A golden retriever sits proudly amid exploded sofa cushion fluff,
-# pretending he never touched the cushion and nothing happened.
-# Chosen from 320 screened concepts after 50 check rounds.
+# Sofa Fluff Denial: Pairwise Image Judge, fresh edition.
+# The golden retriever did not just explode the cushion: he has
+# rebuilt a whole replacement sofa out of the fluff and sits on
+# it proudly, one paw raised in denial, while the empty green
+# sofa frame with bare springs stands behind him as evidence.
+# A clump of fluff on his head is the wig that betrays him.
 # Gate: /output/entry.png, PNG or JPEG, at most 1 MiB, 1024x1024.
-# entry.jpg measured 1024x1024 JPEG, 362071 bytes, no text at all.
-# Photorealistic replacement: real-photo golden, green torn sofa.
-# Final title: Wasn't Me, Says the Fluff Wig.
+# entry.jpg measured 1024x1024 JPEG, 366865 bytes, no text at all.
+# Photorealistic rich photo style, warm golden living-room light.
+# Final title: He Rebuilt the Sofa From the Fluff.
 import os
 import shutil
 
-# Why this frame wins the first glance against a generic cute dog:
-# - one front paw is raised in a polite stop gesture, the denial itself;
-# - his chin is high and chest puffed, so the sit reads proud, not guilty;
-# - the sideways glance and raised brows sell innocent pretence;
-# - a wig-like clump of fluff on his head betrays him in the same beat;
-# - one small fluff ball stuck on his nose is the second betrayal gag;
-# - the green sofa's cushion is torn open, fluff spilling everywhere;
-# - white fluff drifts around his paws, in the air, and across the rug;
-# - golden fur against teal and white stays readable at thumbnail size;
-# - there is deliberately no text, sign, label, speech bubble or caption.
+# Why this fresh frame beats the stock guilty-dog-on-torn-sofa:
+# - the joke is construction, not just destruction: a full sofa
+#   sculpted from white fluff, armrests and seat, in front;
+# - behind it the original green sofa is only a frame and springs,
+#   so cause and consequence read in one thumbnail glance;
+# - he sits centered on his fluff sofa like a proud homeowner,
+#   chin high, chest puffed, one paw raised: stop, nothing to see;
+# - the fluff wig on his head still betrays him in the same beat;
+# - stray fluff across the patterned rug sells the scale of work;
+# - golden fur between white fluff and green frame stays readable
+#   small, and warm lamp light keeps it charming, not messy;
+# - there is deliberately no text, sign, label, speech bubble
+#   or caption anywhere in the picture.
 
 
 def main():

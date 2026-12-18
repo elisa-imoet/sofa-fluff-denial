@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/elisa-imoet/sofa-fluff-denial/rank.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
 [![reward](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/elisa-imoet/sofa-fluff-denial/reward.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
 
-A golden retriever sits proudly amid exploded sofa cushion fluff, one paw raised in polite denial, a fluff wig on his head betraying him. One caption-free image, no text.
+Fresh edition: the golden retriever rebuilt a whole replacement sofa out of the exploded cushion fluff and sits on it proudly, one paw raised in denial, the empty green sofa frame and bare springs behind him, a fluff wig on his head betraying him. One caption-free photorealistic image, no text.
 
 ## Run it
 
