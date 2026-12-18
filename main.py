@@ -4,6 +4,7 @@
 # Chosen from 320 screened concepts after 50 check rounds.
 # Gate: /output/entry.png, PNG or JPEG, at most 1 MiB, 1024x1024.
 # entry.jpg measured 1024x1024 JPEG, 282571 bytes, no text at all.
+# Final title: Wasn't Me, Says the Fluff Wig.
 import os
 import shutil
 
@@ -24,9 +25,9 @@ def main():
     source = os.path.join(here, "entry.jpg")
     if not os.path.exists(source):
         source = os.path.join(os.getcwd(), "entry.jpg")
-    output_directory = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(output_directory, exist_ok=True)
-    target = os.path.join(output_directory, "entry.png")
+    destination_directory = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(destination_directory, exist_ok=True)
+    target = os.path.join(destination_directory, "entry.png")
     shutil.copyfile(source, target)
     print(f"wrote {target} ({os.path.getsize(target)} bytes)")
 
